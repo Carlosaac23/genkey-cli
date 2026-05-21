@@ -27,7 +27,7 @@
     "fmt": "oxfmt",
     "lint": "oxlint",
     "prebuild": "node scripts/generate-version.mjs",
-    "publish:npm": "pnpm build && npm publish --access public",
+    "publish:npm": "npm run build && npm publish --access public",
     "start": "node dist/index.js"
   },
   "dependencies": {
@@ -35,7 +35,7 @@
     "uuid": "^14.0.0"
   },
   "devDependencies": {
-    "@types/node": "^25.5.0",
+    "@types/node": "^25.9.0",
     "oxfmt": "^0.47.0",
     "oxlint": "^1.56.0",
     "typescript": "^6.0.2"
