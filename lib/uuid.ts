@@ -1,7 +1,4 @@
 import { randomUUID, randomUUIDv7 } from 'node:crypto';
-// import {randomUUIDv7} from 'node:crypto'
-// import * as crypto from 'node:crypto'
-// import { v7 as uuidv7 } from 'uuid';
 
 function generateUuid(version: number = 4): string {
   if (version === 4) {
@@ -13,7 +10,7 @@ function generateUuid(version: number = 4): string {
       return randomUUID();
     }
 
-    return randomUUIDv7()
+    return randomUUIDv7();
   }
 
   throw new Error(`Unsupported UUID version: ${version}`);
