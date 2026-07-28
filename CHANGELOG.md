@@ -4,6 +4,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.8] - 2026-05-04
+
+### Changed
+
+- Fully replaced `uuid` package with native `node:crypto`'s `randomUUIDv7`.
+- Cleaned up commented-out imports in `lib/uuid.ts`.
+
+### Chore
+
+- Updated dependencies: TypeScript 6→7, `@types/node` 25→26, `oxlint` 1.56→1.75, `clipboardy` 5.3.1→5.3.2.
+
 ## [1.1.7] - 2026-05-04
 
 ### Added
