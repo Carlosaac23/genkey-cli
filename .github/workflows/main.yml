@@ -19,16 +19,11 @@ jobs:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
 
-      - name: Install pnpm
-        uses: pnpm/action-setup@v3
-        with:
-          version: latest
-
       - name: Install dependencies
-        run: pnpm install
+        run: npm ci
 
       - name: Build and publish
-        run: pnpm publish:npm
+        run: npm run publish:npm
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
