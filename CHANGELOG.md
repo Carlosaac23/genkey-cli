@@ -4,6 +4,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.9] - 2026-11-27
+
+### Added
+
+- Added CI checks for lint, formatting, and TypeScript compilation on pull requests and pushes to `main`.
+- Added contributor and commit guidelines, plus `fmt:check` and `lint:fix` scripts.
+
+### Changed
+
+- Switched dependency installation and publishing to pnpm with a committed lockfile.
+- Renamed CLI modules to use kebab-case filenames.
+- Updated the release workflow to use Node.js 26 and create the GitHub Release in a separate job after publishing to npm.
+
 ## [1.1.8] - 2026-05-04
 
 ### Changed
