@@ -25,7 +25,9 @@
   "scripts": {
     "build": "tsc",
     "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
     "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
     "prebuild": "node scripts/generate-version.mjs",
     "publish:npm": "pnpm run build && pnpm publish --access public",
     "start": "node dist/index.js"
