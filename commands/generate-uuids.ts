@@ -1,5 +1,5 @@
 import { getArgs } from '../helpers/args.js';
-import { copyToClipboard } from '../helpers/copyToClipboard.js';
+import { copyToClipboard } from '../helpers/copy-to-clipboard.js';
 import { formatOutput } from '../helpers/format.js';
 import { generateUuidV4, generateUuidV7 } from '../lib/uuid.js';
 

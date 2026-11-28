@@ -1,9 +1,9 @@
 import { getArgs } from '../helpers/args.js';
-import { copyToClipboard } from '../helpers/copyToClipboard.js';
+import { copyToClipboard } from '../helpers/copy-to-clipboard.js';
 import { fail } from '../helpers/error.js';
 import { formatOutput } from '../helpers/format.js';
-import { logWarning } from '../helpers/logWarning.js';
-import { generateSecretKey } from '../lib/secretKey.js';
+import { logWarning } from '../helpers/log-warning.js';
+import { generateSecretKey } from '../lib/secret-key.js';
 
 export async function generateSecretKeyCommand() {
   const args = getArgs();

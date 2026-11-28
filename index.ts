@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { generateSecretKeyCommand } from './commands/generateSecretKey.js';
-import { generateUuidCommand, generateUuidV7Command } from './commands/generateUuids.js';
+import { generateSecretKeyCommand } from './commands/generate-secret-key.js';
+import { generateUuidCommand, generateUuidV7Command } from './commands/generate-uuids.js';
 import { getArgs } from './helpers/args.js';
 import { printHelp } from './helpers/help.js';
 import { showVersion } from './helpers/version.js';
