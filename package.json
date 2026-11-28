@@ -27,7 +27,7 @@
     "fmt": "oxfmt",
     "lint": "oxlint",
     "prebuild": "node scripts/generate-version.mjs",
-    "publish:npm": "npm run build && npm publish --access public",
+    "publish:npm": "pnpm run build && pnpm publish --access public",
     "start": "node dist/index.js"
   },
   "dependencies": {
@@ -38,5 +38,6 @@
     "oxfmt": "^0.47.0",
     "oxlint": "^1.75.0",
     "typescript": "^7.0.2"
-  }
+  },
+  "packageManager": "pnpm@12.18.0"
 }

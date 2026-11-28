@@ -5,7 +5,7 @@ A simple CLI tool to generate secret keys and UUIDs directly from your terminal.
 ## Installation
 
 ```bash
-npm i -g genkey-cli
+pnpm add -g genkey-cli
 ```
 
 ## Why genkey-cli?
